@@ -1,0 +1,44 @@
+# Nested source repositories are handled separately from the benchmark workspace.
+repos/
+
+# Python cache and virtual environments
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Temporary runtime and cache files
+*.tmp
+*.temp
+*.cache
+*.log
+Thumbs.db
+Desktop.ini
+
+# Dataset archives and compressed bundles
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.xz
+Crop_HS02DB*.*
+
+# Large benchmark data/model artifacts
+*.hdf5
+*.weights.h5
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+outputs/*/data/
+outputs/*/checkpoints/
+outputs/**/data/
+outputs/**/checkpoints/
